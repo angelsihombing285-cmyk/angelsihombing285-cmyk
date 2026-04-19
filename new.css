@@ -1,0 +1,84 @@
+/* Pengaturan Umum */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* Container Utama */
+.main-container {
+    background-color: #ffffff;
+    max-width: 700px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border: 1px solid #ddd;
+}
+
+/* Header (Nama & NIM di tengah) */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-img {
+    border-radius: 50%;
+    margin-top: 15px;
+    border: 3px solid #3498db;
+}
+
+/* Paragraf dan Span */
+p {
+    line-height: 1.6;
+    color: #333;
+    text-align: justify;
+}
+
+.highlight {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.bisnis {
+    color: #333;
+    font-weight: bold;
+}
+
+/* Styling List */
+.styled-list {
+    background: #eef2f3;
+    padding: 20px 40px;
+    border-radius: 10px;
+    list-style-type: square;
+}
+
+/* Styling Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #3498db;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
